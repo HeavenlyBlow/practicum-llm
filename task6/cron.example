@@ -1,0 +1,6 @@
+# Ежедневное обновление индекса в 06:00 (macOS/Linux)
+# Установка: crontab -e и вставить строку (путь замените на свой)
+#
+# 0 6 * * * cd /Users/andrej/Desktop/P7 && /Users/andrej/Desktop/P7/.venv/bin/python task6/scripts/update_index.py >> task6/logs/cron.log 2>&1
+
+0 6 * * * cd /ABSOLUTE/PATH/TO/P7 && .venv/bin/python task6/scripts/update_index.py >> task6/logs/cron.log 2>&1

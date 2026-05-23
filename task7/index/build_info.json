@@ -1,0 +1,28 @@
+{
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_dim": 384,
+  "source_knowledge_base": "task2/knowledge_base",
+  "gap_knowledge_base": "task7/knowledge_base_gap",
+  "documents": 44,
+  "chunks": 10380,
+  "removed_documents": [
+    {
+      "file": "task2/knowledge_base/darth_vader.md",
+      "topic": "Xarn Velgor"
+    },
+    {
+      "file": "task2/knowledge_base/death_star.md",
+      "topic": "Void Core"
+    },
+    {
+      "file": "task2/knowledge_base/the_force.md",
+      "topic": "Synth Flux"
+    }
+  ],
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "vector_db": "FAISS",
+  "index_path": "task7/index/faiss",
+  "build_seconds": 47.1,
+  "embed_index_seconds": 40.29
+}

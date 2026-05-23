@@ -1,0 +1,29 @@
+services:
+  rag-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: quantumforge-rag-bot:latest
+    environment:
+      RAG_INDEX_DIR: /app/task3/index/faiss
+      RAG_BUILD_INFO: /app/task3/index/build_info.json
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: qwen3:8b
+    volumes:
+      - ./task3/index:/app/task3/index
+      - hf-cache:/root/.cache/huggingface
+    depends_on:
+      - ollama
+    stdin_open: true
+    tty: true
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+
+volumes:
+  hf-cache:
+  ollama-data:

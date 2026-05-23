@@ -1,0 +1,46 @@
+@startuml
+title Task 6 — ежедневное обновление индекса RAG
+
+skinparam componentStyle rectangle
+
+folder "Источники" {
+  [task2/knowledge_base/*.md] as KB
+  [task6/inbox/*.md, *.txt] as INBOX
+}
+
+node "Планировщик" {
+  [cron 06:00 daily] as CRON
+}
+
+component "update_index.py" as UPD {
+  [scan + manifest diff]
+  [chunk 800/150]
+  [embeddings MiniLM]
+  [FAISS rebuild]
+}
+
+database "task6/index/faiss" as FAISS
+folder "task6/state/manifest.json" as STATE
+folder "task6/logs/*.log\nlast_update.json" as LOGS
+component "RAG bot\nbot_repl.py" as BOT
+
+KB --> UPD
+INBOX --> UPD
+CRON --> UPD : запуск
+UPD --> STATE : новые/изменённые файлы
+UPD --> FAISS
+UPD --> LOGS : время, чанки, ошибки
+FAISS --> BOT : RAG_INDEX_DIR
+
+note right of INBOX
+  Новые документы
+  кладутся в inbox/
+end note
+
+note bottom of LOGS
+  Пример:
+  index updated at 2025-07-17,
+  3 files added, 0 errors
+end note
+
+@enduml
