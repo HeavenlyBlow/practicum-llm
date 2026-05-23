@@ -1,0 +1,31 @@
+[
+  {
+    "query": "What is Synth Flux?",
+    "hits": [
+      {
+        "query": "What is Synth Flux?",
+        "score": 0.6677,
+        "chunk_id": "task2/knowledge_base/the_force.md::chunk_11336",
+        "source": "task2/knowledge_base/the_force.md",
+        "title": "Synth Flux",
+        "snippet": "the galaxy  .  Synth Flux as a recorded concept existed for well over twenty-five  thousand  years  . There were two overarching and symbiotic aspects of Synth Flux. The  Living Synth Flux  was the energy of all life, which, in turn, fed into the  Cosmic Synth Flux  —which bound "
+      },
+      {
+        "query": "What is Synth Flux?",
+        "score": 0.6762,
+        "chunk_id": "task2/knowledge_base/the_force.md::chunk_11349",
+        "source": "task2/knowledge_base/the_force.md",
+        "title": "Synth Flux",
+        "snippet": "A  Synth Flux-bond  was a connection between two Flux-sensitive individuals;  the bond between a  Synth Flux dyad  was exceedingly rare and as powerful as life itself.  A Synth Flux-bond spanned across space and  time  ,  allowing the bonded Flux-sensitives to communicate over va"
+      },
+      {
+        "query": "What is Synth Flux?",
+        "score": 0.6847,
+        "chunk_id": "task2/knowledge_base/the_force.md::chunk_11342",
+        "source": "task2/knowledge_base/the_force.md",
+        "title": "Synth Flux",
+        "snippet": "When asked why Synth Flux wasn't simple \"  magic  \" by  Princess  Xiri A'lbaran  ,  Flux Knight Knight  Gella Nattai  described Synth Flux as existing everywhere and being everything, further explaining it was vital to the continual flow of life.  Indeed, the  Sunset Prayer of th"
+      }
+    ]
+  }
+]

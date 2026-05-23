@@ -1,0 +1,50 @@
+@startuml
+title Task 7 — аналитика покрытия RAG-базы
+
+actor "Golden set / User" as User
+participant "evaluate.py" as Eval
+participant "RAGPipeline" as RAG
+database "FAISS gap index" as FAISS
+participant "Security filter" as Sec
+participant "Coverage evaluator" as Judge
+database "logs.jsonl / logs.csv" as Logs
+
+User -> Eval: вопрос + expected_status
+Eval -> RAG: answer(question, use_llm=false)
+RAG -> FAISS: similarity_search_with_score(top_k)
+
+alt индекс пустой или не найден
+  FAISS --> RAG: ошибка загрузки
+  RAG --> Eval: failure
+  Eval -> Logs: status=index_error
+else чанки найдены
+  FAISS --> RAG: chunks + scores + metadata
+  RAG -> Sec: filter_chunks(chunks)
+  alt вредоносный или невалидный чанк
+    Sec --> RAG: безопасные чанки + blocked_count
+  else безопасный контекст
+    Sec --> RAG: чанки без изменений
+  end
+
+  alt best_score выше порога
+    RAG --> Eval: "Я не знаю.", reason=low_relevance
+  else retrieval ok
+    RAG --> Eval: top source, score, chunk text
+  end
+end
+
+Eval -> Judge: сравнить с golden question
+Judge -> Judge: expected source / keywords / unknown
+
+alt известная тема покрыта
+  Judge --> Eval: passed=true, status=answer
+else удалённая или отсутствующая тема
+  Judge --> Eval: passed=true, status=unknown
+else нерелевантный источник или ложный ответ
+  Judge --> Eval: passed=false, failure reason
+end
+
+Eval -> Logs: query, timestamp, sources,\nanswer_length, status, passed
+Eval --> User: summary.json
+
+@enduml

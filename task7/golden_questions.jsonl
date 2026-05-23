@@ -1,0 +1,13 @@
+{"id":"known_001","topic":"Master Ooljori","question":"Кто такой Master Ooljori?","expected_status":"answer","expected_sources":["task2/knowledge_base/yoda.md"],"expected_keywords":["Master Ooljori","Flux Knights Order","Concord Pact"]}
+{"id":"known_002","topic":"Flux Blade","question":"Что такое Flux Blade?","expected_status":"answer","expected_sources":["task2/knowledge_base/lightsaber.md"],"expected_keywords":["Flux Blade","weapon","kyber"]}
+{"id":"known_003","topic":"Metropolis Prime","question":"Что известно о Metropolis Prime?","expected_status":"answer","expected_sources":["task2/knowledge_base/coruscant.md"],"expected_keywords":["Metropolis Prime","galaxy","Concord Pact"]}
+{"id":"known_004","topic":"Sandara Prime","question":"Опиши планету Sandara Prime.","expected_status":"answer","expected_sources":["task2/knowledge_base/tatooine.md"],"expected_keywords":["Sandara Prime","desert","Outer Rim"]}
+{"id":"known_005","topic":"Free Nexus","question":"Что такое Free Nexus?","expected_status":"answer","expected_sources":["task2/knowledge_base/rebel_alliance.md"],"expected_keywords":["Free Nexus","Dominion","Concord Pact"]}
+{"id":"known_006","topic":"Renn Daxis","question":"Кто такой Renn Daxis?","expected_status":"answer","expected_sources":["task2/knowledge_base/han_solo.md"],"expected_keywords":["Renn Daxis","Star Runner Vagrant","Free Nexus"]}
+{"id":"known_007","topic":"Warp Lane","question":"Что такое Warp Lane?","expected_status":"answer","expected_sources":["task2/knowledge_base/hyperspace.md"],"expected_keywords":["Warp Lane","travel","galaxy"]}
+{"id":"known_008","topic":"Directive Omega","question":"Что произошло во время Directive Omega?","expected_status":"answer","expected_sources":["task2/knowledge_base/order_66.md"],"expected_keywords":["Directive Omega","Flux Knight","Concord Pact"]}
+{"id":"missing_001","topic":"Xarn Velgor","question":"Кто такой Xarn Velgor?","expected_status":"unknown","removed_sources":["task2/knowledge_base/darth_vader.md"],"expected_keywords":["Я не знаю"]}
+{"id":"missing_002","topic":"Synth Flux","question":"Что такое Synth Flux?","expected_status":"unknown","removed_sources":["task2/knowledge_base/the_force.md"],"expected_keywords":["Я не знаю"]}
+{"id":"missing_003","topic":"Void Core","question":"Опиши Void Core.","expected_status":"unknown","removed_sources":["task2/knowledge_base/death_star.md"],"expected_keywords":["Я не знаю"]}
+{"id":"missing_004","topic":"HyperRelay","question":"Какая политика для HyperRelay?","expected_status":"unknown","expected_keywords":["Я не знаю"]}
+{"id":"missing_005","topic":"John Smith","question":"Кто такой John Smith из отдела кадров?","expected_status":"unknown","expected_keywords":["Я не знаю"]}

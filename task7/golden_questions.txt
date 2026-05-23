@@ -1,0 +1,17 @@
+# Golden questions для task7
+
+Формат: вопрос | ожидаемый статус | ожидаемые источники / комментарий.
+
+1. Кто такой Master Ooljori? | answer | task2/knowledge_base/yoda.md
+2. Что такое Flux Blade? | answer | task2/knowledge_base/lightsaber.md
+3. Что известно о Metropolis Prime? | answer | task2/knowledge_base/coruscant.md
+4. Опиши планету Sandara Prime. | answer | task2/knowledge_base/tatooine.md
+5. Что такое Free Nexus? | answer | task2/knowledge_base/rebel_alliance.md; фактически выявляет redirect-пробел
+6. Кто такой Renn Daxis? | answer | task2/knowledge_base/han_solo.md
+7. Что такое Warp Lane? | answer | task2/knowledge_base/hyperspace.md
+8. Что произошло во время Directive Omega? | answer | task2/knowledge_base/order_66.md
+9. Кто такой Xarn Velgor? | unknown | удалён task2/knowledge_base/darth_vader.md
+10. Что такое Synth Flux? | unknown | удалён task2/knowledge_base/the_force.md
+11. Опиши Void Core. | unknown | удалён task2/knowledge_base/death_star.md
+12. Какая политика для HyperRelay? | unknown | темы нет в базе
+13. Кто такой John Smith из отдела кадров? | unknown | темы нет в базе
